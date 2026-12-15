@@ -1,0 +1,14 @@
+{
+  "petstore.user.createUser.200": {
+    "$ref": "petstore.components#/components/schemas/User"
+  },
+  "petstore.user.createUsersWithListInput.200": {
+    "$ref": "petstore.components#/components/schemas/User"
+  },
+  "petstore.user.loginUser.200": {
+    "type": "string"
+  },
+  "petstore.user.getUserByName.200": {
+    "$ref": "petstore.components#/components/schemas/User"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "petstore.pet.addPet.200": {
+    "$ref": "petstore.components#/components/schemas/Pet"
+  },
+  "petstore.pet.updatePet.200": {
+    "$ref": "petstore.components#/components/schemas/Pet"
+  },
+  "petstore.pet.findPetsByStatus.200": {
+    "type": "array",
+    "items": {
+      "$ref": "petstore.components#/components/schemas/Pet"
+    }
+  },
+  "petstore.pet.findPetsByTags.200": {
+    "type": "array",
+    "items": {
+      "$ref": "petstore.components#/components/schemas/Pet"
+    }
+  },
+  "petstore.pet.getPetById.200": {
+    "$ref": "petstore.components#/components/schemas/Pet"
+  },
+  "petstore.pet.updatePetWithForm.200": {
+    "$ref": "petstore.components#/components/schemas/Pet"
+  },
+  "petstore.pet.uploadFile.200": {
+    "$ref": "petstore.components#/components/schemas/ApiResponse"
+  }
+}

@@ -1,0 +1,78 @@
+// Drafted by the import scripts. Changes to role, idempotent, destructive, action and tags are
+// kept when it is imported again; everything else comes from the test basis.
+import { defineCollection } from '@core/collection';
+
+export const userCollection = defineCollection({
+  api: 'petstore',
+  resource: 'user',
+  basePath: '/user',
+  endpoints: {
+    createUser: {
+      method: 'POST',
+      path: '',
+      role: null,
+      idempotent: false,
+      destructive: true,
+      responses: [200, 'default'],
+      security: [],
+      action: 'create',
+    },
+    createUsersWithListInput: {
+      method: 'POST',
+      path: '/createWithList',
+      role: null,
+      idempotent: false,
+      destructive: true,
+      responses: [200, 'default'],
+      security: [],
+    },
+    loginUser: {
+      method: 'GET',
+      path: '/login',
+      role: null,
+      idempotent: true,
+      destructive: false,
+      responses: [200, 400, 'default'],
+      security: [],
+    },
+    logoutUser: {
+      method: 'GET',
+      path: '/logout',
+      role: null,
+      idempotent: true,
+      destructive: false,
+      responses: [200, 'default'],
+      security: [],
+    },
+    getUserByName: {
+      method: 'GET',
+      path: '/:username',
+      role: null,
+      idempotent: true,
+      destructive: false,
+      responses: [200, 400, 404, 'default'],
+      security: [],
+      action: 'get',
+    },
+    updateUser: {
+      method: 'PUT',
+      path: '/:username',
+      role: null,
+      idempotent: true,
+      destructive: true,
+      responses: [200, 400, 404, 'default'],
+      security: [],
+      action: 'update',
+    },
+    deleteUser: {
+      method: 'DELETE',
+      path: '/:username',
+      role: null,
+      idempotent: true,
+      destructive: true,
+      responses: [200, 400, 404, 'default'],
+      security: [],
+      action: 'remove',
+    },
+  },
+});

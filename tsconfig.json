@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true,
+    "paths": {
+      "@config/*": ["./config/*"],
+      "@collections/*": ["./collections/*"],
+      "@core/*": ["./src/core/*"],
+      "@auth/*": ["./src/auth/*"],
+      "@schemas/*": ["./src/schemas/*"],
+      "@api-types/*": ["./src/types/*"],
+      "@builders/*": ["./src/builders/*"],
+      "@resources/*": ["./src/resources/*"],
+      "@fixtures/*": ["./src/fixtures/*"],
+      "@assertions/*": ["./src/assertions/*"],
+      "@utils/*": ["./src/utils/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.js"],
+  "exclude": ["node_modules", "playwright-report", "test-results", "reports"]
+}

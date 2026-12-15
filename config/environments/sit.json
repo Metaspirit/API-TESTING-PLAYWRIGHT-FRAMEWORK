@@ -1,0 +1,20 @@
+{
+  "name": "sit",
+  "apis": {},
+  "timeoutMs": {
+    "request": 15000,
+    "test": 60000,
+    "async": 30000
+  },
+  "pollIntervalsMs": [500, 1000, 2000],
+  "slaMs": {},
+  "capabilities": {
+    "allowDestructive": true,
+    "allowSecurityProbes": true,
+    "allowRateLimitTests": false
+  },
+  "redactFields": ["email", "phone", "firstName", "lastName"],
+  "defaultHeaders": {
+    "Accept": "application/json"
+  }
+}

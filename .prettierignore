@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+.claude/
+docs/
+test-basis/
+playwright-report/
+test-results/
+reports/
+blob-report/
+all-blob-reports/
+README.md
